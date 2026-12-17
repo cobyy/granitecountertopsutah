@@ -150,10 +150,11 @@ if (galleryContainer && loadMoreBtn && typeof portfolioImages !== 'undefined') {
       const imgName = typeof entry === 'string' ? entry : entry.src;
       const item = document.createElement('div');
       item.className = 'gallery-page-item';
-      item.dataset.lightbox = `images/portfolio/${imgName}`;
+      const ver = typeof entry === 'object' ? '?v=2' : '';
+      item.dataset.lightbox = `images/portfolio/${imgName}${ver}`;
 
       const img = document.createElement('img');
-      img.src = `images/portfolio/${imgName}`;
+      img.src = `images/portfolio/${imgName}${ver}`;
       img.loading = 'lazy';
       const altIdx = (start + idx) % galleryAltTexts.length;
       img.alt = (typeof entry === 'object' && entry.alt) ? entry.alt : galleryAltTexts[altIdx];
