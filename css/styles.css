@@ -1104,3 +1104,13 @@ figure.about-img { margin: 0; }
   .video-testimonial-player { max-width: 300px; margin: 0 auto; }
   .video-testimonial-text { text-align: center; }
 }
+
+/* Services page: three equal photos */
+.gallery-grid.gallery-grid-3 { grid-template-columns: repeat(3, 1fr); grid-template-rows: 340px; gap: 1rem; }
+@media (max-width: 700px) { .gallery-grid.gallery-grid-3 { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: 280px; } }
+/* About page */
+.about-howard { align-self: start; position: sticky; top: 110px; }
+.about-howard img { object-position: 70% center; }
+@media (max-width: 959px) { .about-howard { position: static; } }
+.why-icon { line-height: 1; }
+.why-icon .icon { width: 2.4rem; height: 2.4rem; }
