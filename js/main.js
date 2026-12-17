@@ -150,7 +150,7 @@ if (galleryContainer && loadMoreBtn && typeof portfolioImages !== 'undefined') {
       const imgName = typeof entry === 'string' ? entry : entry.src;
       const item = document.createElement('div');
       item.className = 'gallery-page-item';
-      const ver = typeof entry === 'object' ? '?v=2' : '';
+      const ver = typeof entry === 'object' ? '?v=3' : '';
       item.dataset.lightbox = `images/portfolio/${imgName}${ver}`;
 
       const img = document.createElement('img');
