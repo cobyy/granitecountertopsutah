@@ -135,7 +135,7 @@ if (galleryContainer && loadMoreBtn && typeof portfolioImages !== 'undefined') {
     'Custom granite kitchen peninsula with bullnose edge profile installed in Holladay, Utah',
     'Natural Statuario marble bathroom vanity and tub surround installed in Alpine, Utah',
     'Custom granite outdoor kitchen countertop and bar top installed in South Jordan, Utah',
-    'Seamless granite kitchen island slab installation by Howard Gerstner in Salt Lake County, Utah',
+    'Granite kitchen island slab installation by Howard Gerstner in Salt Lake County, Utah',
   ];
 
   function loadNextBatch() {
