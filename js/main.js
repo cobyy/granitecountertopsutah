@@ -184,3 +184,8 @@ if (galleryContainer && loadMoreBtn && typeof portfolioImages !== 'undefined') {
   loadNextBatch();
   loadMoreBtn.addEventListener('click', loadNextBatch);
 }
+
+// ─── Before/after video: no autoplay for people who prefer reduced motion ───
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.before-after-video').forEach(v => { v.pause(); v.removeAttribute('autoplay'); v.controls = true; });
+}

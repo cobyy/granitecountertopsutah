@@ -1087,3 +1087,20 @@ figure.about-img { margin: 0; }
   .nav-logo .logo-main { font-size: 0.75rem; }
   .nav-hamburger { scale: 0.8; transform-origin: right; }
 }
+
+/* ─── Videos ─────────────────────────────── */
+.before-after { display: grid; grid-template-columns: 1fr minmax(0, 360px); gap: 3rem; align-items: center; margin: 3.5rem auto 0; max-width: 900px; }
+.before-after-text h3 { font-size: 1.6rem; margin: 0.5rem 0 0.75rem; }
+.before-after-text p { color: var(--text-mid); line-height: 1.75; }
+.before-after-video { width: 100%; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md); background: #111; display: block; }
+.video-testimonial { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 3rem; align-items: center; max-width: 900px; margin: 0 auto 3.5rem; }
+.video-testimonial-player { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: var(--radius-md); box-shadow: var(--shadow-md); background: #111; display: block; }
+.video-testimonial-text blockquote { font-size: 1.5rem; line-height: 1.4; font-style: italic; color: var(--stone-700); margin: 0.5rem 0 1rem; }
+.video-testimonial-text p { color: var(--text-mid); line-height: 1.75; }
+.video-testimonial-quote { font-style: italic; font-weight: 600; color: var(--stone-700) !important; margin-top: 0.75rem; }
+@media (max-width: 760px) {
+  .before-after, .video-testimonial { grid-template-columns: 1fr; gap: 1.5rem; }
+  .before-after-video { max-width: 360px; margin: 0 auto; }
+  .video-testimonial-player { max-width: 300px; margin: 0 auto; }
+  .video-testimonial-text { text-align: center; }
+}
