@@ -923,6 +923,10 @@ form.contact-form { display: flex; flex-direction: column; gap: 1rem; }
   gap: 1.5rem;
   margin-top: 2.5rem;
 }
+/* Homepage "Meet Howard" block reuses the About layout */
+figure.about-img { margin: 0; }
+.meet-howard .about-img img { height: 520px; object-position: 65% center; }
+@media (max-width: 700px) { .meet-howard .about-img img { height: 380px; } }
 .stat-box {
   background: var(--stone-50);
   border: 1px solid var(--stone-200);

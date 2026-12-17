@@ -145,16 +145,18 @@ if (galleryContainer && loadMoreBtn && typeof portfolioImages !== 'undefined') {
 
     if (imagesToLoad.length === 0) return;
 
-    imagesToLoad.forEach((imgName, idx) => {
+    imagesToLoad.forEach((entry, idx) => {
+      // Entries are either a filename string or { src, alt } with a photo-specific description
+      const imgName = typeof entry === 'string' ? entry : entry.src;
       const item = document.createElement('div');
       item.className = 'gallery-page-item';
       item.dataset.lightbox = `images/portfolio/${imgName}`;
-      
+
       const img = document.createElement('img');
       img.src = `images/portfolio/${imgName}`;
       img.loading = 'lazy';
       const altIdx = (start + idx) % galleryAltTexts.length;
-      img.alt = galleryAltTexts[altIdx];
+      img.alt = (typeof entry === 'object' && entry.alt) ? entry.alt : galleryAltTexts[altIdx];
 
       item.appendChild(img);
       galleryContainer.appendChild(item);
